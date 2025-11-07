@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - PSP</title>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- Link CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1 class="page-title">Q4 : Contact Us with jQuery</h1>
+  <br>
+
+  <!-- Navigation Bar -->
+  <div class="navbar">
+    <div class="nav-buttons">
+      <button class="nav-button"><i class="fa-solid fa-circle-info"></i> About Us</button>
+      <button class="nav-button"><i class="fa-solid fa-briefcase"></i> Our Services</button>
+      <button class="nav-button"><i class="fa-solid fa-file-signature"></i> Registration Form</button>
+      <button class="nav-button"><i class="fa-solid fa-envelope"></i> Contact Us</button>
+    </div>
+  </div>
+
+  <!-- Logo -->
+  <img src="images/psp.png" alt="PSP Logo" class="logo" width="100px" height="100px">
+
+  <!-- Contact Info -->
+  <div class="contact-info">
+    <p>📱 WhatsApp: <a href="https://wa.me/60123456789" target="_blank">Send a WhatsApp message</a></p>
+    <p>📞 Call: [ Your Contact No ]</p>
+    <p>📧 Email: [Your Email Address]</p>
+    <p>🏫 Address:<br>
+      Politeknik Seberang Perai,<br>
+      Jalan Permatang Pauh,<br>
+      13500 Permatang Pauh,<br>
+      Pulau Pinang, Malaysia
+    </p>
+  </div>
+
+  <!-- Social Media Buttons -->
+  <div class="social-icons">
+    <button id="fb">Add Us on Facebook</button>
+    <button id="tw">Add Us on Twitter</button>
+    <button id="ig">Add Us on Instagram</button>
+  </div>
+
+  <!-- Back to Home Button -->
+  <div style="text-align: center; margin-top: 20px;">
+  <button class="back-button" onclick="window.location.href='index.html'">
+    <i class="fa-solid fa-arrow-left"></i> Back to Home
+  </button>
+</div>
+
+
+  <!-- jQuery Interaction -->
+  <script>
+    $(document).ready(function () {
+      // Animate logo on page load
+      $(".logo").hide().fadeIn(2000);
+
+      // Click to toggle contact details
+      $(".nav-button:last").click(function () {
+        $(".contact-info").slideToggle(1000);
+      });
+
+      // Hover effect for nav buttons
+      $(".nav-button").hover(function () {
+        $(this).css({ "background-color": "#ff6600", "color": "#fff" });
+      }, function () {
+        $(this).css({ "background-color": "#000", "color": "#fff" });
+      });
+
+      // Animate social icons when hovered
+      $(".social-icons button").hover(function () {
+        $(this).animate({ opacity: 0.7, fontSize: "18px" }, 200);
+      }, function () {
+        $(this).animate({ opacity: 1, fontSize: "16px" }, 200);
+      });
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,114 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f6fa;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+.page-title {
+  background-color: #0056b3;   /* orange background */
+  color: white;                /* white text */
+  text-align: left;          /* center heading */
+  padding: 15px 0;             /* top & bottom space */
+  margin: 0;                   /* remove default margin */
+  font-size: 24px;             /* nice big text */
+  letter-spacing: 1px;         /* little spacing */
+  border-bottom: 3px solid #000; /* optional black line under */
+}
+
+
+/* Navigation Bar */
+.navbar {
+  background-color: #000000;
+  padding: 15px;
+}
+
+.nav-button {
+  background-color: #007bff;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav-button:hover {
+  background-color: #0056b3;
+}
+
+/* Logo */
+.logo {
+  margin: 30px auto;
+  width: 150px;
+  display: block;
+}
+
+/* Contact Info */
+.contact-info {
+  background: white;
+  display: inline-block;
+  text-align: left;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contact-info p {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+/* Social Media Buttons */
+.social-icons button {
+  background-color: #004080;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform 0.3s;
+}
+
+.social-icons button:hover {
+  transform: scale(1.1);
+}
+
+/* Responsive for Mobile */
+@media (max-width: 600px) {
+  .nav-button {
+    display: block;
+    width: 90%;
+    margin: 8px auto;
+  }
+
+  .contact-info {
+    width: 90%;
+  }
+
+  .logo {
+    width: 120px;
+  }
+}
+.back-button {
+  background-color: #f9f9f9;       /* light white background */
+  color: #000;                     /* black text */
+  border: 1px solid #ddd;          /* light border */
+  padding: 10px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);  /* soft shadow */
+  transition: 0.3s;
+}
+
+.back-button:hover {
+  background-color: #eee;          /* light grey on hover */
+  transform: scale(1.03);
+}
+
